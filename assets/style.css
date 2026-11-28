@@ -13,5 +13,6 @@ h1{margin:0 0 14px}
 .item b{display:block}.item span{color:var(--mut);font-size:14px}.item a{color:var(--ac);font-size:13px;word-break:break-all}
 .n{color:var(--mut);min-width:26px;font-size:13px}
 .av{flex:0 0 120px;height:96px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:38px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){.grid{grid-template-columns:1fr}}
 a.tile{display:block;color:inherit;text-decoration:none}a.back{text-decoration:none}
 main.wide{max-width:1200px}.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}.list .item{margin:0;align-items:flex-start}img.av{object-fit:cover;display:block;height:auto;aspect-ratio:4/3}.list .av{width:130px;max-width:130px;flex:0 0 130px;height:auto}@media(max-width:760px){.list{grid-template-columns:1fr}.list .av{width:96px;max-width:96px;flex-basis:96px}}header a{color:inherit;text-decoration:none;display:block}
